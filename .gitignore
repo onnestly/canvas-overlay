@@ -1,0 +1,7 @@
+dist/
+*.exe
+*.zip
+*.log
+.obsidian/
+data.json
+

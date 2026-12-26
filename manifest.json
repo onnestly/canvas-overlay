@@ -1,0 +1,10 @@
+{
+  "id": "canvas-overlay",
+  "name": "Canvas Overlay",
+  "version": "0.7.0",
+  "minAppVersion": "1.16.2",
+  "description": "Open the original Canvas in a movable desktop overlay with animated reveal and adjustable transparency.",
+  "author": "onnestly",
+  "authorUrl": "https://github.com/onnestly",
+  "isDesktopOnly": true
+}
